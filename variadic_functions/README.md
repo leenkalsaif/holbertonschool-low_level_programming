@@ -11,3 +11,4 @@ This project covers variadic functions in C, using `stdarg.h`
 
 ## Compilation
 gcc -Wall -pedantic -Werror -Wextra -std=gnu89 *.c -o a
+| `1-print_numbers.c` | Prints numbers followed by a new line |
