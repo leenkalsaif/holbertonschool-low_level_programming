@@ -1,0 +1,10 @@
+# argc, argv
+
+This project covers command line arguments in C: how to use `argc` and
+`argv`, the two prototypes of `main`, and how to handle unused variables.
+
+## Files
+| File | Description |
+|------|-------------|
+| `main.h` | Header file with all prototypes |
+| `0-whatsmyname.c` | Prints the name of the program |
