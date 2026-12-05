@@ -50,3 +50,5 @@ quit
 ## Author
 
 Leen Alsaif
+
+| `1-list_len.c` | Function that returns the number of elements in a `list_t` list |
