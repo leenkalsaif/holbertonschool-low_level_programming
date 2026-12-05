@@ -1,0 +1,52 @@
+# Singly Linked Lists
+
+This project covers singly linked lists in C.
+
+## Data structure
+
+```c
+typedef struct list_s
+{
+	char *str;
+	unsigned int len;
+	struct list_s *next;
+} list_t;
+```
+
+## Files
+
+| File | Description |
+|------|-------------|
+| `lists.h` | Header file with the `list_t` struct and function prototypes |
+| `0-print_list.c` | Function that prints all elements of a `list_t` list |
+
+## Compilation
+cat > singly_linked_lists/README.md << 'EOF'
+# Singly Linked Lists
+
+This project covers singly linked lists in C.
+
+## Data structure
+
+```c
+typedef struct list_s
+{
+	char *str;
+	unsigned int len;
+	struct list_s *next;
+} list_t;
+```
+
+## Files
+
+| File | Description |
+|------|-------------|
+| `lists.h` | Header file with the `list_t` struct and function prototypes |
+| `0-print_list.c` | Function that prints all elements of a `list_t` list |
+
+## Compilation
+quit
+
+## Author
+
+Leen Alsaif
