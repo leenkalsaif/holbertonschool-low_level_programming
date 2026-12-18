@@ -1,0 +1,9 @@
+# File I/O
+
+Low-level programming project about file descriptors, permissions, and the
+`open`, `close`, `read` and `write` system calls in C.
+
+## Tasks
+
+* **0. Tread lightly, she is near**: `0-read_textfile.c` reads a text file and prints it to the standard output.
+
