@@ -6,4 +6,4 @@ Low-level programming project about file descriptors, permissions, and the
 ## Tasks
 
 * **0. Tread lightly, she is near**: `0-read_textfile.c` reads a text file and prints it to the standard output.
-
+* **1. Under the snow**: `1-create_file.c` creates a file with `rw-------` permissions and writes text to it.
